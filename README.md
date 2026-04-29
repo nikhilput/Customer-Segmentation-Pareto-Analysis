@@ -23,10 +23,10 @@ This project performs RFM (Recency, Frequency, Monetary) analysis using SQL in G
 **Description:**
 This query combines 12 monthly sales tables into a single dataset using `UNION ALL`, creating a unified table for further analysis.
 
-📸 SQL Query:
+ SQL Query:
 ![Query](screenshots/query_sales.png)
 
-📸 Output:
+ Output:
 ![Output](screenshots/sales_table.png)
 
 ---
